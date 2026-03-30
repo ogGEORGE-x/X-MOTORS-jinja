@@ -1,0 +1,114 @@
+main{
+    background-color: #0f0f0f;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    
+
+}
+header{
+    background-color: #333;
+    color: rgb(190, 0, 0);
+    padding: 10px 0;
+    text-align: center;
+}
+nav{
+    margin: 20px 0;
+}
+nav a{  
+    margin: 0 15px;
+    text-decoration: none;
+    color: #d40000;
+    float: left;
+}
+nav a:hover{
+    color: #f00101;
+}
+section{
+    background-color: rgb(56, 56, 56);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+footer{
+    text-align: center;
+    margin-top: 20px;
+    color: #d30303;
+}
+
+/* Gallery styles for car images */
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+.gallery figure{
+    margin: 0;
+    background: #080808;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.gallery img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+.gallery figcaption{
+    padding: 8px 10px;
+    font-size: 0.9rem;
+    color: #c90000;
+}
+
+.hero{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+.hero img{
+    max-width: 45%;
+    border-radius: 6px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+.hero .lead{
+    max-width: 50%;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    background-color: #0f0f0f;
+}
+ul{
+    margin: 0;
+}
+li{
+    list-style: none;
+    margin: 8px 0;
+}ul,li{
+    padding: 0;
+}
+button{
+    background-color: #f00101;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #d30303;
+}
+body{
+    background-color: #0f0f0f;
+    color: #fff;
+}
+h1, h2, h3{
+    color: #f00101;
+}
+a{
+    color: #f00101;
+}

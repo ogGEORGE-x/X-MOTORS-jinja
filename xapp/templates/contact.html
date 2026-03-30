@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact - My App{% endblock %}
+
+{% block content %}
+    <h2>Contact Us</h2>
+    <p>If you have any questions about the cars shown or want to contribute images, reach out and we'll get back to you.</p>
+
+    <h3>Quick Contact</h3>
+    <p>Email: info@example.com</p>
+
+    <h3>More Cars</h3>
+    <div class="gallery">
+        <figure>
+            <a href="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1600&q=80" target="_blank" rel="noopener noreferrer"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80" alt="Sporty car"></a>
+            <figcaption>Sporty Coupe — message us for sourcing info.</figcaption>
+        </figure>
+        <figure>
+            <a href="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=1600&q=80" target="_blank" rel="noopener noreferrer"><img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=800&q=80" alt="Electric car"></a>
+            <figcaption>Electric — sustainable mobility examples.</figcaption>
+        </figure>
+        <figure>
+            <a href="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1600&q=80" target="_blank" rel="noopener noreferrer"><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=80" alt="Racing car"></a>
+            <figcaption>Racer — high performance machines.</figcaption>
+        </figure>
+    </div>
+{% endblock %}
